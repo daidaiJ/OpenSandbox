@@ -52,6 +52,7 @@
 | [沙箱运行时选型：极简版](opensandbox-sandbox-runtime-selection-minimal.md) | 按 STE-zh 简明技术中文编写：五条结论、六行核心数据、五条选型、四条边界；适合快速决策和评审传阅 | 2026-11-15 |
 | [沙箱出口流量如何精准牵引到节点级透明代理（CubeSandbox / OpenShell 拆解与路线选型）](opensandbox-egress-steering-to-node-proxy.md) | 四维控流框架（选流/送流/主体识别/原始目的还原）；CubeSandbox eBPF mark + TPROXY + 透明监听链路与凭证交换；OpenShell 为何不需要节点级透明代理（seccomp/synthetic DNS/per-sandbox supervisor）；R1–R10 十条路线对比、池化/microVM/单机选型与 P0 验收判据 | 2026-11-16 |
 | [远程分支近期调研整理（2026-11）](opensandbox-remote-branch-research-roundup-2026-11.md) | 四个未合并调研分支 + 三个已在 dev 的相邻调研：sandbox 设计路线与五个项目、MCP 身份凭证与 Code Mode、AnkaCloud 密度与持久化、gVisor 快照保真度实测、just-bash S3 VFS；横向结论与 P0–P2 吸收顺序 | 2026-11-29 |
+| [Sandboxes from 0 to 1：从 syscall 到 microVM 的沙箱构建笔记](sandboxes-from-0-to-1-hemant-notes.md) | Hemant 的 BranchVM 实践：syscall/namespace/容器到 Firecracker+KVM；golden snapshot + CoW + reflink + demand paging；cgroup/netns/nftables；宿主 LLM 网关注入凭据与 SSRF 校验；OpenAI Artifactory 共享服务事件；基准数据与对 OpenSandbox 的落点 | 2026-11-30 |
 | [OSSFS 桶挂载机制：从 Pydantic harness 到沙箱存储](opensandbox-ossfs-volume-mount-mechanism.md) | Pydantic harness 透传 `Volume`；Docker runtime 宿主 `ossfs`/`ossfs2` FUSE 挂载 + 容器 bind mount 全链路；引用计数/回收；K8s 仅 `pvc`/`host`，OSS 需走 CSI PVC；存储语义、限制与排查 | 2026-12-01 |
 
 ## 方案设计

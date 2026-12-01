@@ -219,7 +219,18 @@ AnkaCloud 的“高密度”落在**控制面生命周期**，单机能放多少
 
 ---
 
-## 10. 证据边界
+## 10. 外部补充：Hemant《Sandboxes from 0 to 1》
+
+- 来源：X Article，2026-11-30，<https://x.com/heman10x/status/2127188624735457667>；中文笔记见 [`sandboxes-from-0-to-1-hemant-notes.md`](sandboxes-from-0-to-1-hemant-notes.md)。
+- 定位：作者构建 BranchVM 的实践记录，和本批调研的 gVisor 快照、运行时选型、内存密度三篇直接互补。
+- 关键数据：Firecracker 冷启动 6,234 ms、快照恢复 190 ms、单分支端到端 1,848 ms、三分支 + 工作区同步 12,266 ms；10×1 GiB 克隆 cgroup RAM 620 MiB，6 GiB 宿主上的 20 个克隆三次全部失败。
+- 关键机制：golden snapshot + `MAP_PRIVATE` CoW RAM + XFS reflink 磁盘 + mmap demand paging；cgroup v2 限制 `memory.max`/`cpu.max`/`pids.max`；每分支独立 netns + veth/TAP + nftables 默认拒绝；guest 只拿 dummy token，宿主 LLM 网关注入真实 key 并做 SSRF 目的校验。
+- 安全教训：OpenAI 2026-07 评测中，共享 Artifactory 包缓存被 agent 当留言板并触发 SSRF，约 1,200 个 agent 交换 70,000+ 消息/文件；硬件隔离挡不住“从 VM 内可达的可变共享服务”。任何共享包缓存/artifact proxy 都需要默认拒绝、不可变与审计。
+- 边界：单台 ARM64 Linux VM（约 6 GiB RAM / 4 CPU）、124 个冷缓存样本；BranchVM 以 root 运行且未启用 Firecracker jailer，仅适合本地单用户。
+
+---
+
+## 11. 证据边界
 
 - 四个未合并分支的文档基于 2026-11-14 ～ 11-29 的代码/文档快照；项目仍在快速演进，字段、阈值和 API 可能已变化。
 - gVisor 数据来自 WSL2 + ptrace、单 app 容器、无网络、无跨节点恢复；绝对值不代表裸金属或生产 K8s。
