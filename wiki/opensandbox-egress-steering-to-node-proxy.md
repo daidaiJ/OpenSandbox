@@ -9,7 +9,7 @@ type: project
 > 调研日期：2026-11-16
 > CubeSandbox 依据：`TencentCloud/CubeSandbox` @ `5182230`（`docs/architecture/network.md`、`CubeEgress/` 源码与启动脚本；未读 CubeVS eBPF C 源码）
 > OpenShell 依据：`D:\pro\openshell` @ `1358941`（本地源码 + `architecture/` 文档）
-> 本仓依据：`dev` @ `8aff879f`（`components/egress/`、fast-sandbox 共享代理、`docs/guides/credential-vault.md`、`wiki/opensandbox-external-egress-control-plane-and-credentials.md`）
+> 本仓依据：`dev` @ `8aff879f`（`components/egress/`、fast-sandbox 共享代理、`docs/guides/credential-vault.md`、`wiki/opensandbox-external-egress-control-plane-and-credentials.md`（本地草稿，未入库））
 > 定位：机制整理与路线选型。**未做联调实测**；性能、兼容性结论需 PoC 验证。
 
 ---

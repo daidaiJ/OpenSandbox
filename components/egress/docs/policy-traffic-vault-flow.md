@@ -148,7 +148,7 @@ tag changes even when delete-then-create resets the public revision to `1`, so
 recreation cannot accidentally validate a pre-delete snapshot. Consequently, the
 first flow after a successful create, patch, or delete acknowledgement observes
 that mutation without a timer or cache-expiry sleep. See
-[fast-sandbox-mitm-data-plane](../../../docs/components/egress-fast-sandbox-mitm-data-plane.md).
+[fast-sandbox-mitm-data-plane](../../../docs/architecture/network/egress.md).
 
 `404` has one explicit meaning for the addon: there is no active vault for the
 selected subject, so any older cached snapshot is removed and the flow remains
