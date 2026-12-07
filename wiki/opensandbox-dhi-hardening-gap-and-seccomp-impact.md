@@ -194,5 +194,5 @@ env:
 - [execd init 模式实施指导](opensandbox-execd-init-rollout-guide.md)
 - [隔离会话池化落地 SOP](opensandbox-isolated-sessions-pool-mode-best-practices-sop.md)
 - [K8s NetworkPolicy vs Egress 边车](opensandbox-k8s-networkpolicy-vs-egress-sidecar.md)
-- [加固容器 vs 微虚机内存账本](opensandbox-hardened-container-vs-microvm-memory-density.md)
+- [沙箱运行时内存与密度实测](opensandbox-microvm-kernel-and-sandbox-metrics-comparison.md)
 - 本仓实现：`components/execd/pkg/isolation/seccomp_gen.go`、`components/execd/pkg/runtime/hardening_linux.go`、`components/execd/configs/isolation.example.toml`、`server/opensandbox_server/services/k8s/security_context.py`

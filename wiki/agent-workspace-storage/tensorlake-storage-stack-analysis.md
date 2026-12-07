@@ -12,6 +12,8 @@ type: project
 > - 远程分支 `docs/agent-workspace-storage-sidecar-research`，commit `175596f32`（已合入 dev 的本专题）
 >
 > 证据边界：TensorLake 的块存储、调度器、快照引擎和 Artifact Storage 服务端在闭源侧；公开仓库只覆盖 SDK/CLI、Artifact Storage 客户端 wire 类型、TLFS 挂载的公开接口。本文把 **README/PR 宣称** 与 **源码/接口事实** 分开标注，未做性能复现。远程分支方案是未实施的设计，本文把它当作设计对照，不当作已验证实现。
+>
+> 维护：2026-12-07 初稿；同日复核 TensorLake 文件/PR 链接与站内相对链接，修正 1 处指向未入库文档的引用。
 
 ## 0. 结论先行
 

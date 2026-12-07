@@ -25,6 +25,7 @@
 4. **后绑定**：控制面负责 workspace 元数据、租约和 binding；Sidecar/Agent 负责在 Pod 创建后把工作区挂进预留槽位。
 5. **配额**：不依赖远端目录配额。本地项目配额/emptyDir/FUSE 做硬限，控制面做租户预留，commit 做提交闸门；无项目配额且无特权时只能做软配额。
 6. **后端**：NFS PVC、S3 兼容端点、JuiceFS、Curvine、本地 PV 都通过统一适配层接入；JuiceFS/Curvine 复用缓存、配额和 clone。
+7. **外部对照**：TensorLake 的 Artifact Storage/TLFS 印证了 manifest + 分块去重 + 直传/直读 + 显式快照的可行性；本专题 P0 优先吸收数据面，不引入块存储。详见 [tensorlake-storage-stack-analysis.md](tensorlake-storage-stack-analysis.md)。
 
 ## 状态
 

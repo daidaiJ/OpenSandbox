@@ -1121,3 +1121,4 @@ const bash = new Bash({ fs, cwd: "/workspace" });
   - [原型与提交清单](prototypes.md)
   - [Agent 场景 FUSE 开源项目推荐](references/agent-scenario-fuse-projects.md)
   - [沙箱存储设计优化](references/sandbox-storage-design-optimization.md)
+  - [TensorLake 沙箱存储栈拆解与 Sidecar 方案对比](tensorlake-storage-stack-analysis.md)
