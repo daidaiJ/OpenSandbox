@@ -94,6 +94,7 @@
 | [KVM/microVM 沙箱远程存储挂载形态选型](opensandbox-vm-microvm-remote-storage-mount-forms.md) | **两平面拆分**（启动盘绝不远程挂载 vs 用户工件才是选型题）；启动盘已有解＝S3 制品库+DART+XFS reflink CoW，`overlaybd` 是契约默认；工件平面**全后端零实现**（ossfs 宿主 FUSE 且 Docker-only、S3 中间件在宿主容器、fsb 直接拒 volumes）；A/B/C/D 四形态对比与**按 guest OS 分叉**建议；与 D-5/fsb background-sync 立场冲突 + Fastlet 预留存储槽替代方案 | 选型分析（未实施） |
 | [凭证管理控制台 WebUI：范围与成本估算](opensandbox-credential-admin-webui-cost-estimate.md) | 与 agentgateway 内置 UI 的边界（K8s 只读、standalone 无 RBAC/审计/多租户）；4 角色 + 绑定/密文/审计实体 + revision 状态机；9 页清单与验收；**MVP 36–46 人日、完整版 55–70 人日**；Vault/只读看板/CLI 三条降本路径与实施顺序 | 估算/规划（未实施） |
 | [Agent 场景文件持久化优化：通用工作区存储 Sidecar 专题研究](agent-workspace-storage/research.md) | Sidecar 透明接入、本地缓存 + NFS/S3 持久化、Pod 后绑定、无后端目录配额时的配额控制；含原型对照、绑定协议与落地路线 | 方案设计（未实施） |
+| [TensorLake 沙箱存储栈拆解与工作区 Sidecar 方案对比](agent-workspace-storage/tensorlake-storage-stack-analysis.md) | 公开仓库 commit `f12f05f`：块存储/快照宣称与证据边界；Artifact Storage 的 FastCDC + SHA-256、64 MiB 直传、读计划、合并租约、单请求元数据；TLFS 的懒读、WAL 检查点、显式快照、单写者、元数据预热；与 Sidecar 方案逐项对比及 P0–P2 吸收建议 | 对比分析（未实施） |
 
 ## 参考
 

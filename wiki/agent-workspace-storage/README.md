@@ -12,6 +12,7 @@
 | 文档 | 内容 |
 |---|---|
 | [research.md](research.md) | 主研究文档：原型调研、设计空间、标准组件、绑定协议、后端适配、配额、可靠性、落地路线 |
+| [tensorlake-storage-stack-analysis.md](tensorlake-storage-stack-analysis.md) | TensorLake 公开存储栈拆解（块存储、Artifact Storage、TLFS）；与本文 Sidecar 方案的逐项对比与 P0–P2 吸收建议 |
 | [prototypes.md](prototypes.md) | 原型仓库、调研提交、许可证、关键代码路径和复现方式 |
 | [references/agent-scenario-fuse-projects.md](references/agent-scenario-fuse-projects.md) | 参考：Agent 场景 FUSE 开源项目推荐 |
 | [references/sandbox-storage-design-optimization.md](references/sandbox-storage-design-optimization.md) | 参考：沙箱存储设计优化 |
