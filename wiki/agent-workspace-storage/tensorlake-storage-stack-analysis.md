@@ -209,6 +209,6 @@ Agent 工作区的典型 IO 不是大文件顺序读，而是 **git/npm/pytest/r
 - 远程分支方案参考：[references/sandbox-storage-design-optimization.md](references/sandbox-storage-design-optimization.md)、[references/agent-scenario-fuse-projects.md](references/agent-scenario-fuse-projects.md)
 - 现有 S3 中间件：[opensandbox-pooled-session-s3-sync-middleware.md](../opensandbox-pooled-session-s3-sync-middleware.md)、[changes/pooled-session-s3-sync.md](../../changes/pooled-session-s3-sync.md)
 - Fast Sandbox 内容寻址制品库与 DART：[docs/architecture/fast-sandbox/storage.md](../../docs/architecture/fast-sandbox/storage.md)
-- microVM 远程存储挂载形态：[opensandbox-vm-microvm-remote-storage-mount-forms.md](../opensandbox-vm-microvm-remote-storage-mount-forms.md)
+- 节点本地卷暂停/恢复与 S3 归档：[opensandbox-nonpool-node-local-volume-pause-resume.md](../opensandbox-nonpool-node-local-volume-pause-resume.md)
 - Dragonfly 对 per-user 工件的判定：[opensandbox-dragonfly-s3-cache-acceleration-assessment.md](../opensandbox-dragonfly-s3-cache-acceleration-assessment.md)
 - 业务决策 D-4/D-5/D-6：[MEMORY.md](../../MEMORY.md)
